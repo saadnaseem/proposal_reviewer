@@ -1,0 +1,21 @@
+# Confidential review inputs/outputs — never publish proposals or reports
+review_this/
+proposal_review_*/
+*_run_*/
+
+# Copyrighted source papers + sensitive example review (citations kept in reference/source_papers/README.md)
+reference/source_papers/*.pdf
+reference/source_papers/*.docx
+reference/source_papers/*.png
+reference/source_papers/*.rtf
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# scratch
+*.tmp
+/tmp/
